@@ -1,0 +1,48 @@
+name: Expand measured study archive
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/expand-study.yml'
+permissions:
+  contents: write
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand original files without retraining
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive=Grokfast_Measured_Study_Final.zip
+          test -f "$archive"
+          if test -d experiment; then
+            echo "Expanded study already exists; leaving recorded files unchanged."
+            exit 0
+          fi
+          unzip -t "$archive"
+          unzip -Z1 "$archive" > /tmp/study-members.txt
+          if awk '/^\// || /(^|\/)\.\.($|\/)/ || /(^|\/)\.git($|\/)/ {found=1} END {exit !found}' /tmp/study-members.txt; then
+            echo "Unsafe archive path; stopping."
+            exit 1
+          fi
+          mkdir experiment
+          unzip -q "$archive" -d experiment
+          mkdir -p docs
+          sha256sum "$archive" > docs/original_archive_sha256.txt
+          find experiment -type f -print0 | sort -z | xargs -0 sha256sum > docs/expanded_files_sha256.txt
+          {
+            echo '## Expanded measured study'
+            echo 'Original ZIP retained. Extracted files are byte-preserved; no training was run.'
+            echo '### File inventory'
+            echo '\`\`\`text'
+            find experiment -maxdepth 3 -type f | sort
+            echo '\`\`\`'
+          } >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add experiment docs/original_archive_sha256.txt docs/expanded_files_sha256.txt
+          git commit -m "Expose measured source, results, and provenance as browsable files"
+          git push
