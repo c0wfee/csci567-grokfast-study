@@ -1,0 +1,5 @@
+mode,n,final_accuracy_pct_mean,final_accuracy_pct_sample_sd,first95_successes,first95_censored_at_50000,first95_mean_among_reached,first95_sample_sd_among_reached,first95_restricted_mean_to_50000,sustained95_successes,sustained95_censored_at_50000,sustained95_mean_among_reached,sustained95_sample_sd_among_reached,sustained95_restricted_mean_to_50000
+author_baseline,5,88.47508593523216,7.464895469755957,2,3,47860,1074.8023074035523,49144,0,5,,,50000
+wd_control,5,100.0,0.0,5,0,4872,3511.377222686278,4872,5,0,19820,8978.142903741285,19820
+ema,5,100.0,0.0,5,0,1150,274.5906043549196,1150,5,0,7348,3488.9067055454493,7348
+norm,5,100.0,0.0,5,0,1496,253.14027731674784,1496,5,0,25786,7009.709694416738,25786

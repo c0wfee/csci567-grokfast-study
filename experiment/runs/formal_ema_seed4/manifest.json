@@ -1,0 +1,71 @@
+{
+  "mode": "ema",
+  "seed": 4,
+  "budget": 50000,
+  "label": "formal_ema_seed4",
+  "status": "completed",
+  "started_utc": "2026-12-13T20:30:28Z",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "author_main_sha256": "8fb0936d046f6b4d345fb8b86c63d6d64301cf4cc2025dbab1e568f0f4b572bd",
+  "study_sha256": "735799e3b374b0212180d4c5f072a0a5fbb300212fa55a79f54df433f13b4ded",
+  "configuration": {
+    "label": "formal_ema_seed4",
+    "seed": 4,
+    "p": 97,
+    "budget": 50000,
+    "batch_size": 512,
+    "lr": 0.001,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "weight_decay": 0.005,
+    "optimizer": "Adam",
+    "filter": "ema",
+    "alpha": 0.98,
+    "window_size": 100,
+    "lamb": 2.0,
+    "two_stage": false,
+    "save_weights": false
+  },
+  "initialization_sha256": "e9a51ed9e782f811f2e9cdac369f3c8807e9c01c0ac98206367c6bf2da3f50cd",
+  "parameters": 422784,
+  "train_indices_sha256": "04d25d086de89459033ffff338ed14795c040b4c82bc58136456cf876a294afe",
+  "validation_indices_sha256": "d7aeac6c1fb8b809fc127e93447c5c9ac702b717d54d085f0f1bbb654a695231",
+  "thresholds": {
+    "0.9": {
+      "first": {
+        "onset_step": 1360,
+        "confirmation_step": 1360
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 6630,
+        "confirmation_step": 7620
+      }
+    },
+    "0.95": {
+      "first": {
+        "onset_step": 1500,
+        "confirmation_step": 1500
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 12540,
+        "confirmation_step": 13530
+      }
+    },
+    "0.99": {
+      "first": {
+        "onset_step": 2010,
+        "confirmation_step": 2010
+      },
+      "sustained_100_evaluations": null
+    }
+  },
+  "recorded_evaluations": 5000,
+  "last_recorded_step": 50000,
+  "final_validation_accuracy": 1.0,
+  "result_sha256": "1eec84c2341c9bc82413776d2c365b2b98ab89e8509124b87e9d588595fa84a3",
+  "norm_audits": [],
+  "returncode": 0,
+  "wall_seconds": 441.84389186499993,
+  "finished_utc": "2026-12-13T20:37:50Z"
+}

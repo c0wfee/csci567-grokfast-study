@@ -1,0 +1,56 @@
+{
+  "mode": "author_baseline",
+  "seed": 0,
+  "budget": 1000,
+  "label": "smoke_author_baseline_seed0",
+  "status": "completed",
+  "started_utc": "2026-12-13T18:35:42Z",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "author_main_sha256": "8fb0936d046f6b4d345fb8b86c63d6d64301cf4cc2025dbab1e568f0f4b572bd",
+  "study_sha256": "735799e3b374b0212180d4c5f072a0a5fbb300212fa55a79f54df433f13b4ded",
+  "configuration": {
+    "label": "smoke_author_baseline_seed0",
+    "seed": 0,
+    "p": 97,
+    "budget": 1000,
+    "batch_size": 512,
+    "lr": 0.001,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "weight_decay": 0,
+    "optimizer": "Adam",
+    "filter": "none",
+    "alpha": 0.98,
+    "window_size": 100,
+    "lamb": 2.0,
+    "two_stage": false,
+    "save_weights": false
+  },
+  "initialization_sha256": "a9e9239dd49a5ba301b46c5bd056ad821af60ddb01478ebb0f47f7038c589977",
+  "parameters": 422784,
+  "train_indices_sha256": "0e739477879c02cc09acafa1e1250f4afe41214b452ea767f790ba6851f04a12",
+  "validation_indices_sha256": "212ac00ce8c1171a415f5c7af030cd788c961a825fd79694a32721c6c53c3268",
+  "thresholds": {
+    "0.9": {
+      "first": null,
+      "sustained_100_evaluations": null
+    },
+    "0.95": {
+      "first": null,
+      "sustained_100_evaluations": null
+    },
+    "0.99": {
+      "first": null,
+      "sustained_100_evaluations": null
+    }
+  },
+  "recorded_evaluations": 100,
+  "last_recorded_step": 1000,
+  "final_validation_accuracy": 0.09858247422680412,
+  "result_sha256": "a9c069fb5bbd76bec68cda1bbcfa8e7d9ab53ee6ac90685772c3cf3b5827e077",
+  "norm_audits": [],
+  "returncode": 0,
+  "wall_seconds": 7.9441964020000455,
+  "finished_utc": "2026-12-13T18:35:50Z"
+}

@@ -1,0 +1,74 @@
+{
+  "mode": "wd_control",
+  "seed": 5,
+  "budget": 50000,
+  "label": "formal_wd_control_seed5",
+  "status": "completed",
+  "started_utc": "2026-12-13T20:53:13Z",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "author_main_sha256": "8fb0936d046f6b4d345fb8b86c63d6d64301cf4cc2025dbab1e568f0f4b572bd",
+  "study_sha256": "735799e3b374b0212180d4c5f072a0a5fbb300212fa55a79f54df433f13b4ded",
+  "configuration": {
+    "label": "formal_wd_control_seed5",
+    "seed": 5,
+    "p": 97,
+    "budget": 50000,
+    "batch_size": 512,
+    "lr": 0.001,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "weight_decay": 0.005,
+    "optimizer": "Adam",
+    "filter": "none",
+    "alpha": 0.98,
+    "window_size": 100,
+    "lamb": 2.0,
+    "two_stage": false,
+    "save_weights": false
+  },
+  "initialization_sha256": "854a7c1b66e2828ec3f1edc28122ac039d0991c15d2d1f5b9d2f9051fd0e24d6",
+  "parameters": 422784,
+  "train_indices_sha256": "7023aa60ebd1abe3117d8cbae4d852db607d3ee6afaef931d5aa13e571183346",
+  "validation_indices_sha256": "2d325990176f6be63387684f4910e64f5fedc16e2cb0ac3affa8f187930b4dda",
+  "thresholds": {
+    "0.9": {
+      "first": {
+        "onset_step": 6300,
+        "confirmation_step": 6300
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 8950,
+        "confirmation_step": 9940
+      }
+    },
+    "0.95": {
+      "first": {
+        "onset_step": 6310,
+        "confirmation_step": 6310
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 12640,
+        "confirmation_step": 13630
+      }
+    },
+    "0.99": {
+      "first": {
+        "onset_step": 6360,
+        "confirmation_step": 6360
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 18420,
+        "confirmation_step": 19410
+      }
+    }
+  },
+  "recorded_evaluations": 5000,
+  "last_recorded_step": 50000,
+  "final_validation_accuracy": 1.0,
+  "result_sha256": "2b0eac0f4d404e6935b41b0ae7ba51ced12dc845da921122b8a82691bb6cc153",
+  "norm_audits": [],
+  "returncode": 0,
+  "wall_seconds": 375.84589810800026,
+  "finished_utc": "2026-12-13T20:59:29Z"
+}

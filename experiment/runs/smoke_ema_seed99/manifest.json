@@ -1,0 +1,56 @@
+{
+  "mode": "ema",
+  "seed": 99,
+  "budget": 1000,
+  "label": "smoke_ema_seed99",
+  "status": "completed",
+  "started_utc": "2026-12-13T18:36:50Z",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "author_main_sha256": "8fb0936d046f6b4d345fb8b86c63d6d64301cf4cc2025dbab1e568f0f4b572bd",
+  "study_sha256": "735799e3b374b0212180d4c5f072a0a5fbb300212fa55a79f54df433f13b4ded",
+  "configuration": {
+    "label": "smoke_ema_seed99",
+    "seed": 99,
+    "p": 97,
+    "budget": 1000,
+    "batch_size": 512,
+    "lr": 0.001,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "weight_decay": 0.005,
+    "optimizer": "Adam",
+    "filter": "ema",
+    "alpha": 0.98,
+    "window_size": 100,
+    "lamb": 2.0,
+    "two_stage": false,
+    "save_weights": false
+  },
+  "initialization_sha256": "0e0f25fdd69640dccf4b2b10d1e43fdd9eae552dfb4ecd876a3510156224ccea",
+  "parameters": 422784,
+  "train_indices_sha256": "8e02beedabd20963eb982fd9121996912c1a8f9d574cef22270be4c48af9166e",
+  "validation_indices_sha256": "9088cbb141dd52bfebb292177dec1a8d4eaa9d4425839b9890a7e7ca367a6f59",
+  "thresholds": {
+    "0.9": {
+      "first": null,
+      "sustained_100_evaluations": null
+    },
+    "0.95": {
+      "first": null,
+      "sustained_100_evaluations": null
+    },
+    "0.99": {
+      "first": null,
+      "sustained_100_evaluations": null
+    }
+  },
+  "recorded_evaluations": 100,
+  "last_recorded_step": 1000,
+  "final_validation_accuracy": 0.5393041241209942,
+  "result_sha256": "bf4f72d268a10c3ca480b09b831ed455bce1fd4b30aeac5dcdf916513aeca18f",
+  "norm_audits": [],
+  "returncode": 0,
+  "wall_seconds": 10.288163937999968,
+  "finished_utc": "2026-12-13T18:37:01Z"
+}

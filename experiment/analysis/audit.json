@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-13T21:16:42Z",
+  "run_count": 22,
+  "formal_count": 20,
+  "checks": [
+    "Paired initializations and splits match within seeds",
+    "Five distinct initializations and splits",
+    "Same author and study source hashes for all 22 runs",
+    "Each CSV has all 5000 evaluations through 50000 updates",
+    "All logged losses and accuracies finite"
+  ],
+  "norm_sample_max_relative_error": 2.2432703872254933e-07,
+  "sampled_zero_direction_exceptions": 0,
+  "norm_match_samples_pass": true
+}

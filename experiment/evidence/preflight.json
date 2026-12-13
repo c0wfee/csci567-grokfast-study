@@ -1,0 +1,23 @@
+{
+  "initialization_checks": [
+    [
+      0,
+      "a9e9239dd49a5ba301b46c5bd056ad821af60ddb01478ebb0f47f7038c589977"
+    ],
+    [
+      1,
+      "48bc85de40f909782ce02299b2c69f24f76fb827279ea60bba45d586d571b767"
+    ],
+    [
+      2,
+      "bd58a9557c344e87661475112c4ec2f18453bc5e86d51a11f8f911ac963d927f"
+    ],
+    [
+      0,
+      "a9e9239dd49a5ba301b46c5bd056ad821af60ddb01478ebb0f47f7038c589977"
+    ]
+  ],
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "source_sha256": "8fb0936d046f6b4d345fb8b86c63d6d64301cf4cc2025dbab1e568f0f4b572bd"
+}

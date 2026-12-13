@@ -1,0 +1,74 @@
+{
+  "mode": "ema",
+  "seed": 3,
+  "budget": 50000,
+  "label": "formal_ema_seed3",
+  "status": "completed",
+  "started_utc": "2026-12-13T20:01:48Z",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "author_main_sha256": "8fb0936d046f6b4d345fb8b86c63d6d64301cf4cc2025dbab1e568f0f4b572bd",
+  "study_sha256": "735799e3b374b0212180d4c5f072a0a5fbb300212fa55a79f54df433f13b4ded",
+  "configuration": {
+    "label": "formal_ema_seed3",
+    "seed": 3,
+    "p": 97,
+    "budget": 50000,
+    "batch_size": 512,
+    "lr": 0.001,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "weight_decay": 0.005,
+    "optimizer": "Adam",
+    "filter": "ema",
+    "alpha": 0.98,
+    "window_size": 100,
+    "lamb": 2.0,
+    "two_stage": false,
+    "save_weights": false
+  },
+  "initialization_sha256": "0856b42e1bcf613339b04ff1f2ddad9b0036ba43680d682169552119c81605be",
+  "parameters": 422784,
+  "train_indices_sha256": "07846341dc7fb3d6ac9d7047c927e1b85b40a06cf05014d314a03ddeba07c9ca",
+  "validation_indices_sha256": "ec3279bdd6216afdd423a815a205c84672830f3da09827257dc55eaa03908515",
+  "thresholds": {
+    "0.9": {
+      "first": {
+        "onset_step": 1040,
+        "confirmation_step": 1040
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 7900,
+        "confirmation_step": 8890
+      }
+    },
+    "0.95": {
+      "first": {
+        "onset_step": 1140,
+        "confirmation_step": 1140
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 7900,
+        "confirmation_step": 8890
+      }
+    },
+    "0.99": {
+      "first": {
+        "onset_step": 1210,
+        "confirmation_step": 1210
+      },
+      "sustained_100_evaluations": {
+        "onset_step": 21070,
+        "confirmation_step": 22060
+      }
+    }
+  },
+  "recorded_evaluations": 5000,
+  "last_recorded_step": 50000,
+  "final_validation_accuracy": 1.0,
+  "result_sha256": "d32e9d97158160371beee39655f0ba27ec7dbab14b1480fa83842478b5caad2e",
+  "norm_audits": [],
+  "returncode": 0,
+  "wall_seconds": 433.5861075040002,
+  "finished_utc": "2026-12-13T20:09:02Z"
+}
