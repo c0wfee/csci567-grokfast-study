@@ -18,18 +18,14 @@ jobs:
           set -euo pipefail
           archive=Grokfast_Measured_Study_Final.zip
           test -f "$archive"
-          if test -d experiment; then
-            echo "Expanded study already exists; leaving recorded files unchanged."
-            exit 0
-          fi
           unzip -t "$archive"
           unzip -Z1 "$archive" > /tmp/study-members.txt
           if awk '/^\// || /(^|\/)\.\.($|\/)/ || /(^|\/)\.git($|\/)/ {found=1} END {exit !found}' /tmp/study-members.txt; then
             echo "Unsafe archive path; stopping."
             exit 1
           fi
-          mkdir experiment
-          unzip -q "$archive" -d experiment
+          mkdir -p experiment
+          unzip -nq "$archive" -d experiment
           mkdir -p docs
           sha256sum "$archive" > docs/original_archive_sha256.txt
           find experiment -type f -print0 | sort -z | xargs -0 sha256sum > docs/expanded_files_sha256.txt
@@ -43,6 +39,8 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add experiment docs/original_archive_sha256.txt docs/expanded_files_sha256.txt
+          git add -f experiment
+          git add docs/original_archive_sha256.txt docs/expanded_files_sha256.txt
+          if git diff --cached --quiet; then exit 0; fi
           git commit -m "Expose measured source, results, and provenance as browsable files"
           git push
